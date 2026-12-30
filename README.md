@@ -5,7 +5,7 @@
 **Duck BX** is a standalone **Recurrent-Depth Sparse-MoE Looped Transformer** (2.40M ternary/int8 parameters) running entirely on a **TinyFPGA BX** (Lattice iCE40LP8K, 7,680 logic cells, 16 KiB BRAM, 0 DSPs, 1 MB Quad-SPI flash). Plug it into any computer and open any serial terminal — **no CPU, no Python, no Docker, no cloud**.
 
 > [!NOTE]
-> **Manage your expectations:** this is a tongue-in-cheek proof of concept, not an LLM. It runs a tiny **2.40M-parameter ternary model** in 16 KiB of RAM and 6,747 logic cells, trained to ask dry rubber-duck debugging questions (and occasionally miss the mark). It was built to push the TinyFPGA BX to its limits and serve as a reusable stepping stone for future FPGA experiments — USB CDC, Quad-SPI weight streaming, bit-exact fixed-point RTL, and safe flashing.
+> **Manage your expectations:** this is a tongue-in-cheek proof of concept — yes, it really is an autoregressive **Transformer language model** under the hood, just a *tiny* **2.40M-parameter ternary** one (not a general-purpose *Large* Language Model) squeezed into 16 KiB of RAM and 6,747 logic cells. It is trained to ask dry rubber-duck debugging questions (and will occasionally miss the mark). It was built to push the TinyFPGA BX to its limits and serve as a reusable stepping stone for future FPGA experiments — USB CDC, Quad-SPI weight streaming, bit-exact fixed-point RTL, and safe flashing.
 
 ```text
 Duck BX. Senior listener, unpaid.
@@ -46,6 +46,17 @@ Or use the helper script on Linux (Docker is only needed for flashing, probing, 
 ```
 
 > **Quit `screen`:** press `Ctrl+A`, release, press `k`, then `y`.
+
+### Try It in Your Browser (Bit-Exact Emulator)
+
+No TinyFPGA BX on your desk? Chat with the exact same model directly in your browser at **[www.madebytokens.com/duck-bx](https://www.madebytokens.com/duck-bx/)**. It loads the real **689 KiB `release/duck_weights.bin`** flash image in pure client-side JavaScript (zero backend, zero cloud) and includes a live **Silicon X-Ray** panel showing on-chip flash tokenization, loop depth (`1L–4L`), 3-gram `COPY` hits, the 14-expert MoE heatmap, `rw0..rw3` anti-repetition ring, `LFSR` state, and the emulated `duck_mood_led.v` eye LED.
+
+Run or verify it locally:
+
+```sh
+make web-check               # node web/verify_emulator.mjs (600/600 tokens, loops & experts)
+python3 -m http.server 8000  # open http://localhost:8000/web/
+```
 
 ### On-Chip Slash Commands & Eye LED
 

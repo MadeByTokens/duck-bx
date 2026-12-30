@@ -9,12 +9,13 @@ RUN  = docker run --rm --network none -u $(shell id -u):$(shell id -g) -v "$(CUR
 # Only these commands can see the board.
 BOARD = $(RUN) --device $(DEV) --group-add $(shell stat -c %g $(DEV)) $(IMAGE)
 
-.PHONY: setup install chat check duck-sim duck-build help image build sim info backup prog probe clean check-dev
+.PHONY: setup install chat check web-check duck-sim duck-build help image build sim info backup prog probe clean check-dev
 help:
 	@echo "make setup                      check permissions, build the small helper image"
 	@echo "make install                    safely program Duck BX (release/duck.*) into the board"
 	@echo "make chat                       talk to Duck BX over USB serial (starts it if needed)"
 	@echo "make check                      compare the real board with the reference (600/600)"
+	@echo "make web-check                  verify the browser JS emulator (600/600 + 7 ASCII turns)"
 	@echo "make probe                      read-only flash JEDEC ID and status register probe"
 	@echo "make duck-sim | duck-build      run Verilator suites / rebuild release/duck.bin"
 	@echo "make image | build | sim | info | backup | prog | clean  [PROJECT=$(PROJECT)]"
@@ -54,6 +55,9 @@ chat:
 	@./duck.sh chat
 check:
 	@./duck.sh check
+
+web-check:
+	node web/verify_emulator.mjs
 
 # The targets below need the big toolchain image (make image).
 duck-sim:

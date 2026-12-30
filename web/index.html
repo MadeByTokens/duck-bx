@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Duck BX — Bit-Exact FPGA Looped-MoE Emulator</title>
+  <meta name="description" content="Chat with Duck BX in your browser: a bit-exact integer emulator running the exact 689 KiB TinyFPGA BX Looped-MoE flash image." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c1116'/%3E%3Crect x='2' y='2' width='28' height='28' rx='4' fill='none' stroke='%23e6b84c' stroke-width='2'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='11' font-weight='700' text-anchor='middle' fill='%23e6b84c'%3E%3E_%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell" id="dropZone">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">&gt;_</div>
+        <div>
+          <div class="brand-title-row">
+            <h1>Duck BX</h1>
+            <span class="badge">Bit-Exact iCE40LP8K Emulator</span>
+            <span class="badge badge-muted">2.40M Ternary Looped-MoE</span>
+          </div>
+          <p class="brand-sub">Runs the exact <code>duck_weights.bin</code> (689 KiB) flash image in pure client-side JS &mdash; zero backend, zero cloud.</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <label class="btn btn-ghost" for="fileInput" title="Load a local duck_weights.bin flash image">Load .bin</label>
+        <input id="fileInput" type="file" accept=".bin" hidden />
+        <a class="btn btn-ghost" href="https://github.com/MadeByTokens/duck-bx" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+      </div>
+    </header>
+
+    <!-- Virtual Hardware Strip -->
+    <section class="hw-strip" aria-label="Virtual TinyFPGA BX controls">
+      <div class="hw-led-group">
+        <div class="led-bezel" title="Emulated rtl/duck_mood_led.v eye LED">
+          <span class="led-dot" id="ledDot"></span>
+        </div>
+        <div class="led-meta">
+          <div class="led-line">
+            <span class="led-kaomoji" id="moodFace">(-_-)</span>
+            <span class="led-mood-name" id="moodName">deadpan</span>
+          </div>
+          <div class="led-state" id="hwState">Loading weights&hellip;</div>
+        </div>
+      </div>
+
+      <div class="hw-controls">
+        <button class="pill-btn active" id="btnDepth" type="button" title="Toggle /adapt (early exit) vs /full (4 loops)">
+          Depth: <strong id="depthLabel">Adaptive</strong>
+        </button>
+        <button class="pill-btn active" id="btnNoise" type="button" title="Cycle /noise 0, 1, 2 (LFSR jitter + anti-repeat)">
+          Noise: <strong id="noiseLabel">1</strong>
+        </button>
+        <button class="pill-btn active" id="btnPace" type="button" title="Toggle realistic 16 MHz TinyFPGA BX pacing vs instant JS">
+          Speed: <strong id="paceLabel">16 MHz</strong>
+        </button>
+        <button class="pill-btn active" id="btnNudge" type="button" title="Toggle 16.8 s silence nudge timer">
+          Nudge: <strong id="nudgeLabel">On</strong>
+        </button>
+      </div>
+
+      <div class="hw-kv">
+        <div class="hw-kv-label">
+          <span>KV Cache</span>
+          <strong id="kvLabel">0 / 192</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="kvBar"></div>
+        </div>
+      </div>
+
+      <button class="btn btn-reset" id="btnReset" type="button" title="Power-cycle virtual TinyFPGA BX (clears RAM &amp; wakes from /boot)">Power-Cycle</button>
+    </section>
+
+    <!-- Loading Banner -->
+    <div class="load-banner" id="loadBanner">
+      <div class="load-banner-head">
+        <span id="loadStatus">Fetching duck_weights.bin&hellip;</span>
+        <span id="loadPct">0%</span>
+      </div>
+      <div class="progress-track load-track">
+        <div class="progress-fill load-fill" id="loadBar"></div>
+      </div>
+    </div>
+
+    <!-- Main Two-Column Workspace -->
+    <main class="workspace">
+      <!-- Left: Serial Console -->
+      <section class="panel console-panel" aria-label="USB CDC Serial Console">
+        <div class="panel-head">
+          <div class="panel-title">
+            <span class="status-dot" id="connDot"></span>
+            <span>Serial Console</span>
+            <code class="panel-meta">115200 8N1 &middot; USB CDC</code>
+          </div>
+          <button class="btn-link" id="btnClearLog" type="button">Clear screen</button>
+        </div>
+
+        <div class="terminal-screen" id="termScreen" role="log" aria-live="polite" tabindex="0"></div>
+
+        <form class="terminal-input-row" id="termForm" autocomplete="off">
+          <span class="prompt-glyph" id="promptGlyph">&gt;</span>
+          <input
+            id="termInput"
+            type="text"
+            placeholder="Describe your bug, or try /help (Enter to send, ↑/↓ history, Ctrl+C)"
+            maxlength="126"
+            spellcheck="false"
+            disabled
+          />
+          <button class="btn btn-send" id="btnSend" type="submit" disabled>Send</button>
+        </form>
+
+        <div class="chips-section">
+          <div class="chips-row" aria-label="On-chip slash commands">
+            <span class="chips-label">Slash</span>
+            <button class="chip chip-cmd" data-send="/help" type="button">/help</button>
+            <button class="chip chip-cmd" data-send="/reset" type="button">/reset</button>
+            <button class="chip chip-cmd" data-send="/adapt" type="button">/adapt</button>
+            <button class="chip chip-cmd" data-send="/full" type="button">/full</button>
+            <button class="chip chip-cmd" data-send="/noise 0" type="button">/noise 0</button>
+            <button class="chip chip-cmd" data-send="/noise 1" type="button">/noise 1</button>
+            <button class="chip chip-cmd" data-send="/noise 2" type="button">/noise 2</button>
+            <button class="chip chip-cmd" data-send="/boot" type="button">/boot</button>
+          </div>
+          <div class="chips-row" aria-label="Sample prompts">
+            <span class="chips-label">Try</span>
+            <button class="chip" data-send="my motor controller randomly resets" type="button">motor resets</button>
+            <button class="chip" data-send="my SPI display returns 0xFF every time" type="button">SPI 0xFF</button>
+            <button class="chip" data-send="it worked yesterday" type="button">worked yesterday</button>
+            <button class="chip" data-send="quack quack" type="button">quack quack</button>
+            <button class="chip" data-send="bye" type="button">bye</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Silicon X-Ray Panel -->
+      <aside class="panel xray-panel" id="xrayPanel" aria-label="Live Silicon X-Ray">
+        <div class="panel-head">
+          <div class="panel-title">
+            <span>Silicon X-Ray</span>
+            <code class="panel-meta">Live Internals</code>
+          </div>
+          <button class="btn-link" id="btnToggleXray" type="button" aria-expanded="true">Collapse</button>
+        </div>
+
+        <div class="xray-body" id="xrayBody">
+          <!-- Reaction & User Tokens -->
+          <div class="xray-card">
+            <div class="xray-card-head">
+              <span>Last Reaction &amp; Input Tokens</span>
+              <span class="tag tag-reaction" id="rxTag">&mdash;</span>
+            </div>
+            <div class="token-strip" id="userTokens">
+              <span class="muted-note">Send a message to inspect on-chip flash tokenization.</span>
+            </div>
+          </div>
+
+          <!-- Token-by-Token Depth & Copy Stream -->
+          <div class="xray-card">
+            <div class="xray-card-head">
+              <span>Output Token Depth &amp; Copy Pointer</span>
+              <span class="depth-legend">
+                <i class="dot-l1"></i>1L
+                <i class="dot-l2"></i>2L
+                <i class="dot-l3"></i>3L
+                <i class="dot-l4"></i>4L
+                <i class="dot-cp"></i>COPY
+              </span>
+            </div>
+            <div class="token-strip reply-strip" id="replyTokens">
+              <span class="muted-note">Hover any token for ID, expert route, halt scores, and logit score.</span>
+            </div>
+            <div class="tok-inspector" id="tokInspector">No token selected.</div>
+          </div>
+
+          <!-- 14-Expert MoE Heatmap -->
+          <div class="xray-card">
+            <div class="xray-card-head">
+              <span>14-Expert Sparse MoE Heatmap</span>
+              <span class="xray-sub" id="expSummary">0 dispatches</span>
+            </div>
+            <div class="expert-grid" id="expertGrid"></div>
+          </div>
+
+          <!-- Hardware Registers & Metrics -->
+          <div class="xray-card">
+            <div class="xray-card-head">
+              <span>Registers &amp; Telemetry</span>
+              <code class="lfsr-badge" id="lfsrVal">LFSR 0xACE1</code>
+            </div>
+            <div class="reg-row">
+              <span class="reg-name">rw0..rw3</span>
+              <div class="rw-slots" id="rwSlots">
+                <span class="rw-slot">&mdash;</span>
+                <span class="rw-slot">&mdash;</span>
+                <span class="rw-slot">&mdash;</span>
+                <span class="rw-slot">&mdash;</span>
+              </div>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric">
+                <span class="metric-label">Avg Loops/tok</span>
+                <strong id="mAvgLoops">&mdash;</strong>
+              </div>
+              <div class="metric">
+                <span class="metric-label">Flash Read</span>
+                <strong id="mFlash">0 KB / 0 MB</strong>
+              </div>
+              <div class="metric">
+                <span class="metric-label">16 MHz Est.</span>
+                <strong id="mFpga">&mdash;</strong>
+              </div>
+              <div class="metric">
+                <span class="metric-label">JS Wall Time</span>
+                <strong id="mJs">&mdash;</strong>
+              </div>
+              <div class="metric">
+                <span class="metric-label">Questions</span>
+                <strong id="mQuestions">0</strong>
+              </div>
+              <div class="metric">
+                <span class="metric-label">Bugs (By you)</span>
+                <strong id="mBugs">0</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Honest Expectations Footer -->
+    <footer class="footer">
+      <p>
+        <strong>Manage your expectations:</strong> this is a tongue-in-cheek proof of concept &mdash; a real autoregressive <strong>Transformer language model</strong> under the hood, just a <em>tiny</em> 2.40M-parameter ternary one (not a general-purpose <em>Large</em> Language Model) squeezed into 16 KiB of BRAM and 6,747 logic cells. Every token, loop count, expert route, and LFSR draw matches the real TinyFPGA BX bit-for-bit.
+      </p>
+      <p class="footer-note">
+        Tip: drag &amp; drop any compatible <code>duck_weights.bin</code> onto this page to test another checkpoint.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Drag & Drop Overlay -->
+  <div class="drop-overlay" id="dropOverlay" hidden>
+    <div class="drop-card">Drop <code>duck_weights.bin</code> to load into the emulator</div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
