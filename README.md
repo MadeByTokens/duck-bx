@@ -196,6 +196,7 @@ Copy `projects/blink` to `projects/<name>`, keep `top.v`, `top_tb.v`, and `pins.
 
 - [Training & dataset pipeline (v3c recipe, augmentations, hygiene gate & halt distillation)](docs/training-and-dataset.md)
 - [Web emulator guide (bit-exact JS arithmetic, Silicon X-Ray & GitHub Pages)](docs/web-emulator.md)
+- [Architecture limits, loop depth & reasoning ideas](docs/architecture-limits-and-reasoning.md)
 - [Looped-MoE architecture plan & v1–v3 results](docs/looped-moe-plan.md)
 - [Future TinyFPGA BX ideas, Rotate-the-Loop notes & slash-command reference](docs/future-ideas.md)
 - [Path A alternative: trigram-hash NN + FSM rubber duck](docs/rubber-duck-path-a.md)
