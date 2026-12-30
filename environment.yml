@@ -1,0 +1,10 @@
+# Only for training and exporting Duck BX weights. Not needed to chat or flash release/.
+#   mamba env create -f environment.yml && mamba activate duck-bx
+name: duck-bx
+channels: [conda-forge]
+dependencies:
+  - python>=3.10,<3.14
+  - numpy>=1.26
+  - pytorch>=2.10,<3   # training needs an NVIDIA GPU; rebuilding does not
+  - cuda-cudart-dev    # for train.py --compile: otherwise old headers in /usr/include may be used
+  - pyserial=3.5

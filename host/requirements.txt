@@ -1,0 +1,3 @@
+# Only for running host/duck_check.py WITHOUT Docker. The Docker way (./duck.sh check) needs none of this.
+# Debian/Ubuntu package instead of pip: python3-serial
+pyserial==3.5

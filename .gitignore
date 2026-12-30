@@ -1,0 +1,10 @@
+build/
+backups/
+*.vcd
+__pycache__/
+sim/build/
+fpga/build/
+.claude/
+.env
+.gemini/
+.agents/

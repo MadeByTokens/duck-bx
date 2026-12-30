@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 660" width="1140" height="660">
+  <defs>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/></marker><marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#818CF8"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/></marker><marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/></marker><marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FB7185"/></marker><marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#64748B"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#9CA3AF"/></marker>
+    <pattern id="hatch-rose" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#3B0D1D"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#FB7185" stroke-width="2" stroke-opacity="0.28"/>
+    </pattern>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1520"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="1138.5" height="658.5" rx="14" fill="url(#bg-grad)" stroke="#30363D" stroke-width="1.5"/>
+
+  <text x="30" y="39" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Duck BX v3 — Full-Chip FPGA SoC (fpga/duck_top.v)</text>
+  <text x="30" y="61" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">Standalone zero-CPU Looped-MoE rubber duck · Lattice iCE40LP8K + 1 MB Quad-SPI Flash · Plug into any serial terminal</text>
+  <line x1="30" y1="74" x2="1110" y2="74" stroke="#30363D" stroke-width="1"/>
+  <rect x="1045" y="22" width="65" height="24" rx="12" fill="#3B2606" stroke="#FBBF24" stroke-width="1.1"/><text x="1077.5" y="38" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FDE68A">0 DSPs</text>
+  <rect x="886" y="22" width="151" height="24" rx="12" fill="#063B27" stroke="#34D399" stroke-width="1.1"/><text x="961.5" y="38" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A7F3D0">32/32 BRAMs (100%)</text>
+  <rect x="705" y="22" width="173" height="24" rx="12" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.1"/><text x="791.5" y="38" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#C7D2FE">6,747/7,680 LCs (87%)</text>
+  <rect x="28" y="128" width="148" height="120" rx="9" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="102.0" y="161.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F0F6FC">Host Computer</text>
+  <text x="102.0" y="177.2" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" fill="#E6EDF3">USB CDC Serial</text>
+  <text x="102.0" y="191.1" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" fill="#E6EDF3">screen / picocom /</text>
+  <text x="102.0" y="205.0" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" fill="#E6EDF3">PuTTY / WebSerial</text>
+  <text x="102.0" y="218.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" fill="#E6EDF3">No Python / No Docker</text>
+  <rect x="28" y="304" width="148" height="76" rx="9" fill="#1E293B" stroke="#64748B" stroke-width="1.4"/>
+  <text x="102.0" y="329.6" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">16 MHz Crystal</text>
+  <text x="102.0" y="344.9" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#E6EDF3">Board pin CLK</text>
+  <text x="102.0" y="358.8" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#E6EDF3">Direct brain clock</text>
+  <rect x="28" y="434" width="148" height="76" rx="9" fill="#3B2606" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="102.0" y="459.6" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F0F6FC">Board LED</text>
+  <text x="102.0" y="474.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" fill="#E6EDF3">Eye mood indicator</text>
+  <text x="102.0" y="488.8" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" fill="#E6EDF3">5 moods + flicker</text>
+  <rect x="206" y="96" width="706" height="500" rx="12" fill="#131922" stroke="#444C56" stroke-width="1.6" stroke-dasharray="8,5"/>
+  <text x="224" y="118" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F0F6FC">Lattice iCE40LP8K (fpga/duck_top.v) · 8/8 Global Buffers · SELF_RETURN=0</text>
+  <rect x="224" y="132" width="174" height="176" rx="9" fill="#0A1B2A" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="236" y="150" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7DD3FC">48 MHz Domain (36.8 MHz*)</text>
+  <rect x="238" y="160" width="146" height="132" rx="9" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.4"/>
+  <line x1="238" y1="184" x2="384" y2="184" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="311.0" y="176.1" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7DD3FC">usb_cdc</text>
+  <text x="311.0" y="205.9" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.3" fill="#E6EDF3">VID:PID 1209:0001</text>
+  <text x="311.0" y="219.4" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.3" fill="#E6EDF3">Full-Speed CDC ACM</text>
+  <text x="311.0" y="232.9" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.3" fill="#E6EDF3">USE_APP_CLK = 1</text>
+  <text x="311.0" y="246.4" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.3" fill="#E6EDF3">rx/tx CDC FIFOs</text>
+  <text x="311.0" y="259.9" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.3" fill="#E6EDF3">dtr_o connect edge</text>
+  <text x="311.0" y="273.3" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.3" fill="#E6EDF3">USBP / USBN / USBPU</text>
+  <rect x="238" y="326" width="146" height="62" rx="9" fill="#1E293B" stroke="#64748B" stroke-width="1.4"/>
+  <text x="311.0" y="344.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">SB_PLL40_CORE</text>
+  <text x="311.0" y="359.9" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#E6EDF3">16 MHz → 48 MHz</text>
+  <text x="311.0" y="373.2" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" fill="#E6EDF3">POR reset (256 clk)</text>
+  <rect x="238" y="514" width="146" height="62" rx="9" fill="#3B0D1D" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="311.0" y="533.2" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">SB_WARMBOOT</text>
+  <text x="311.0" y="548.0" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#E6EDF3">go_boot → Image 0</text>
+  <text x="311.0" y="561.0" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#E6EDF3">TinyFPGA bootloader</text>
+  <rect x="418" y="132" width="476" height="444" rx="9" fill="#111622" stroke="#818CF8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="430" y="150" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C7D2FE">16 MHz Domain (routed 22.33 MHz PASS)</text>
+  <rect x="436" y="164" width="210" height="218" rx="9" fill="#3B2606" stroke="#FBBF24" stroke-width="1.4"/>
+  <line x1="436" y1="190" x2="646" y2="190" stroke="#FBBF24" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="449" y="181.3" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FDE68A">duck_terminal.v</text>
+  <text x="449" y="232.6" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#FDE68A">• Bit 7 = 0: ASCII Console</text>
+  <text x="449" y="246.3" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  On-chip BPE tok / detok</text>
+  <text x="449" y="260.1" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  Line edit, Backspace, ANSI</text>
+  <text x="449" y="273.9" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  DTR auto-banner (~197 ms)</text>
+  <text x="449" y="287.7" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  /reset /adapt /full /boot</text>
+  <text x="449" y="301.4" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  /noise 0-2 · /help</text>
+  <text x="449" y="315.2" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  17s nudge · bye stats</text>
+  <text x="449" y="329.0" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#FDE68A">• Bit 7 = 1: Binary Mode</text>
+  <text x="449" y="342.8" text-anchor="start" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">  600/600 verify · 0xB0 boot</text>
+  <rect x="436" y="412" width="188" height="94" rx="9" fill="#291B07" stroke="#FBBF24" stroke-width="1.4"/>
+  <line x1="436" y1="436" x2="624" y2="436" stroke="#FBBF24" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="530.0" y="428.1" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.3" font-weight="700" fill="#FDE68A">duck_mood_led.v</text>
+  <text x="530.0" y="452.8" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.1" fill="#E6EDF3">Comb LUT: duck_moods.hex</text>
+  <text x="530.0" y="466.0" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.1" fill="#E6EDF3">deadpan · skeptical · smug</text>
+  <text x="530.0" y="479.2" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.1" fill="#E6EDF3">alert · waiting · thinking</text>
+  <text x="530.0" y="492.4" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.1" fill="#E6EDF3">Shared tick_idle / tick_boot</text>
+  <rect x="678" y="164" width="198" height="248" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.4"/>
+  <line x1="678" y1="190" x2="876" y2="190" stroke="#818CF8" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="777.0" y="181.3" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#C7D2FE">duck_brain.v</text>
+  <text x="777.0" y="240.7" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">2.40M-param Looped-MoE</text>
+  <text x="777.0" y="254.5" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">d=128 · kv=64 · ff=512</text>
+  <text x="777.0" y="268.2" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">vocab=768 · ctx=192</text>
+  <text x="777.0" y="282.0" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">14 Experts · 4 Max Loops</text>
+  <text x="777.0" y="295.8" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">32/32 BRAMs (16 KiB)</text>
+  <text x="777.0" y="309.6" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">Shared mulshift (0 DSP)</text>
+  <text x="777.0" y="323.3" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">Halt gate (halt_b=-160)</text>
+  <text x="777.0" y="337.1" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">4-slot rw0..rw3 anti-rep</text>
+  <text x="777.0" y="350.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">16-bit LFSR jitter</text>
+  <text x="777.0" y="364.7" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" fill="#E6EDF3">x0m[128:255] ← lbuf port</text>
+  <rect x="678" y="444" width="198" height="44" rx="9" fill="#1E293B" stroke="#64748B" stroke-width="1.4"/>
+  <text x="777.0" y="460.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#F0F6FC">Quad-SPI Arbiter Mux</text>
+  <text x="777.0" y="475.2" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.7" fill="#E6EDF3">term_fl_use = ready &amp; !tok_valid</text>
+  <rect x="678" y="504" width="198" height="58" rx="9" fill="#063B27" stroke="#34D399" stroke-width="1.4"/>
+  <line x1="678" y1="524" x2="876" y2="524" stroke="#34D399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="777.0" y="517.9" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#A7F3D0">duck_flash_reader.v</text>
+  <text x="777.0" y="537.9" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#E6EDF3">CMD 0x6B Quad Output Read</text>
+  <text x="777.0" y="551.3" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#E6EDF3">4 bits/clk = 2 weights/clk</text>
+  <rect x="942" y="434" width="170" height="144" rx="9" fill="#063B27" stroke="#34D399" stroke-width="1.4"/>
+  <line x1="942" y1="460" x2="1112" y2="460" stroke="#34D399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="1027.0" y="451.3" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#A7F3D0">1 MB SPI Flash</text>
+  <text x="1027.0" y="487.6" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" fill="#E6EDF3">AT25SF081 (read-only)</text>
+  <text x="1027.0" y="500.8" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" fill="#E6EDF3">0x00000 Bootloader (RO)</text>
+  <text x="1027.0" y="514.0" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" fill="#E6EDF3">0x28000 duck.bin (135K)</text>
+  <text x="1027.0" y="527.2" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" fill="#E6EDF3">0x50000 Weights (705K)</text>
+  <text x="1027.0" y="540.4" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" fill="#E6EDF3">0x7A800 UI Strings (flash)</text>
+  <text x="1027.0" y="553.6" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" fill="#E6EDF3">0x8C000 14× MoE Experts</text>
+  <path d="M 176 188 L 238 188" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)" marker-start="url(#arr-cyan)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="188.1" y="170.0" width="37.9" height="15.0" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="207" y="180" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7DD3FC">D+/D−</text>
+  <path d="M 176 342 L 238 342" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-slate)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="193.6" y="324.0" width="26.7" height="15.0" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="207" y="334" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#CBD5E1">16M</text>
+  <path d="M 311 326 L 311 292" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="292.4" y="303.2" width="37.3" height="14.8" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="311" y="313" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#7DD3FC">clk48</text>
+  <path d="M 384 202 L 436 202" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="399.5" y="184.2" width="20.9" height="14.8" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="410" y="194" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#7DD3FC">rx</text>
+  <path d="M 436 232 L 384 232" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="399.5" y="214.2" width="20.9" height="14.8" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="410" y="224" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#7DD3FC">tx</text>
+  <path d="M 384 264 L 436 264" fill="none" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="391.8" y="246.5" width="36.4" height="14.5" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="410" y="256" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#7DD3FC">dtr_o</text>
+  <path d="M 646 206 L 678 206" fill="none" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arr-indigo)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="649.3" y="187.7" width="25.4" height="14.3" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="662" y="197" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#C7D2FE">tok</text>
+  <path d="M 678 242 L 646 242" fill="none" stroke="#818CF8" stroke-width="1.8" marker-end="url(#arr-indigo)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="649.3" y="223.7" width="25.4" height="14.3" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="662" y="233" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#C7D2FE">out</text>
+  <path d="M 646 282 L 678 282" fill="none" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arr-amber)" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="647.0" y="263.9" width="30.1" height="14.1" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="662" y="273" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.1" fill="#FDE68A">ctrl</text>
+  <path d="M 646 322 L 678 322" fill="none" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)" marker-start="url(#arr-emerald)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="647.0" y="303.9" width="30.1" height="14.1" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="662" y="313" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.1" fill="#A7F3D0">lbuf</text>
+  <path d="M 504 382 L 504 412" fill="none" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arr-amber)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="464.7" y="391.7" width="30.6" height="14.3" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="480" y="401" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#FDE68A">mood</text>
+  <path d="M 556 412 L 556 382" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-slate)" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="565.1" y="391.7" width="35.7" height="14.3" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="583" y="401" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#CBD5E1">ticks</text>
+  <path d="M 436 472 L 176 472" fill="none" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arr-amber)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="286.5" y="454.0" width="49.1" height="15.0" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="311" y="464" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#FDE68A">LED PWM</text>
+  <path d="M 436 358 L 408 358 L 408 545 L 384 545" fill="none" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-rose)" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="287.6" y="497.5" width="46.9" height="14.5" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="311" y="507" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#FECDD3">go_boot</text>
+  <path d="M 636 382 L 636 466 L 678 466" fill="none" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="627.2" y="429.0" width="49.7" height="14.0" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="652" y="438" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.0" fill="#A7F3D0">VOCAB/UI</text>
+  <path d="M 777 412 L 777 444" fill="none" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="787.6" y="422.5" width="46.9" height="14.5" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="811" y="432" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#A7F3D0">weights</text>
+  <path d="M 777 488 L 777 504" fill="none" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 876 533 L 942 533" fill="none" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)" marker-start="url(#arr-emerald)" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="893.1" y="515.2" width="31.8" height="14.8" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="909" y="525" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#A7F3D0">QSPI</text>
+  <path d="M 176 362 L 216 362 L 216 400 L 418 400" fill="none" stroke="#64748B" stroke-width="1.2" marker-end="url(#arr-slate)" stroke-dasharray="5,4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="290.6" y="384.7" width="40.9" height="14.3" rx="4" fill="#0D1117" fill-opacity="0.92"/>
+  <text x="311" y="394" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.3" fill="#CBD5E1">16 MHz</text>
+  <line x1="30" y1="624" x2="1110" y2="624" stroke="#30363D" stroke-width="1"/>
+  <text x="30" y="644" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6E7681">*usb_cdc runs on 4-cycle clk_gate_q (12 MHz = 83.3 ns): routed clk48 36.75 MHz has &gt;3.06x real timing margin.</text>
+  <text x="1110" y="644" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6E7681">Duck BX v3 · TinyFPGA BX · duck_top.v</text>
+  </svg>

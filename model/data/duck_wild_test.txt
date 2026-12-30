@@ -1,0 +1,76 @@
+# Held-out real-world / live-screen / short / OOD / boundary test set for Duck BX v3.
+# NEVER train on this file!
+
+# Exact prompts from live screen chats
+greeting | Hey, how are you?
+greeting | Hey, how are you doing today?
+greeting | Hi
+who_are_you | what is your name?
+who_are_you | Tell me about you first
+who_are_you | tell me about yourself
+who_are_you | what can you do?
+who_are_you,my_name_is | do you know my name?
+my_name_is | I'm John Doe
+how_it_works,who_are_you | do you know what my code does?
+insult | You seems broke to be honest
+insult | you seem broken
+insult | wrong answer
+insult | are you broken?
+quack_banter | quack quack quack
+quack_banter | quack?
+ask_duck_advice | Any suggestions?
+ask_duck_advice,confused_lost | what?
+ask_duck_advice,confused_lost | help
+ask_duck_advice,confused_lost | help me
+ask_duck_advice,confused_lost | what now?
+ask_duck_advice,confused_lost | which board?
+build_compile | my Rust doesn't build
+build_compile,perf_slow,confused_lost | rust?
+perf_slow | rust is too slow
+rtfm_howto | how do I list directories?
+logs_error,bugs_c_logic | oh dear, it crashed
+peripheral_input | my keyboard stopped working, every key shows "a"
+peripheral_input | My mouse stopped working, what now?
+peripheral_input,confused_lost | my mouse
+peripheral_input | my wifi is not working
+peripheral_input | my keyboard stopped typing
+peripheral_input | my printer won't print
+peripheral_input | my bluetooth headphones keep cutting out
+peripheral_input | my screen is blank
+peripheral_input | my trackpad is dead
+git_deploy_ops | docker won't start
+git_deploy_ops | git is broken
+confused_lost | my laptop froze
+confused_lost | my browser crashed
+confused_lost | it does not work
+confused_lost | it broke
+confused_lost | nothing works
+confused_lost | broken
+confused_lost | fix it
+confused_lost | my coffee machine broke
+confused_lost | stuck
+confused_lost | no idea
+bye | bye
+thanks | thanks
+
+# Tricky technical boundaries & short fragments
+i2c_pullup | my i2c sensor returns 0xff
+i2c_pullup | my i2c eeprom reads all ff
+i2c_pullup | i2c bus gives 0xff
+usb_enum | my usb mouse is not detected in lsusb
+usb_enum | my usb keyboard doesn't enumerate
+usb_enum | no ttyacm device
+spi_mode | spi returns 0xff
+spi_mode | spi mode wrong
+brownout_reset | motor resets mcu
+vague_randomly | my motor controller randomly resets
+vague_should | my code should work but it hangs
+vague_impossible | this bug is impossible
+aha_found_it | ...oh i forgot the pull-up resistor
+stack_memory | hardfault
+bugs_c_logic | segfault
+heat_thermal | mosfet burning
+uart_serial | uart garbage
+watchdog_hang | watchdog reset
+wiring_pins | cold solder joint
+fpga_timing | negative slack

@@ -1,0 +1,92 @@
+# Isolated blind test set for Duck BX v3 (NEVER train on this file).
+# 90 rows = 2 per each of the 45 v3 intents.
+greeting | alright plastic pal, third espresso in, go
+greeting | yo duck, midnight lab shift starts now, hope you're clocked in
+bye | packing up the Saleae, night duck
+bye | pushing the patch and shutting off the bench PSU, catch ya
+who_are_you | wait, am i talking to a PE or a bath toy?
+who_are_you | never caught your handle, do you go by anything or just duck?
+how_it_works | is there a tiny neural net on the iCE40 or am i talking to a lookup table?
+how_it_works | do my UART dumps leave this USB port or stay local inside that lattice?
+thanks | appreciate you sitting through that rant
+thanks | cheers for soaking up my C pointer spiral tonight
+compliment | honestly you're sharper than half our firmware review board
+compliment | best sounding board in this lab, dry humor and zero ego
+insult | you're literally hollow vinyl staring blankly while GDB burns me
+insult | goddamn paperweight, you didn't even blink at my linker map
+silence_nudge | sec, lemme clip the ground lead
+silence_nudge | err, hang on a beat, digging my calipers out of the bin
+quack_banter | honk honk little bird, earned any crumbs today?
+quack_banter | tossed a sourdough crust into the pond for ya
+my_name_is | you can call me Priya
+my_name_is | forgot to introduce myself, folks call me Mateo
+smalltalk_mood | are you secretly sentient in there or just tired like me?
+smalltalk_mood | i honestly hate debugging yaml at 11pm, got any wisdom?
+vague_randomly | my ATmega drops a packet maybe one Tuesday out of ten
+vague_randomly | runs ten clean loops then hiccups on the eleventh, total coin flip
+vague_should | wired the ADS1115 straight off the app note, it's meant to behave
+vague_should | that Rust parser hits every spec requirement, ought to pass cleanly
+vague_impossible | how is that pin high when the trace literally stops at an empty pad?
+vague_impossible | no universe exists where a const table mutates itself in flash
+worked_yesterday | this exact Teensy rig was happily blinking green at Friday's standup
+worked_yesterday | two hours ago the Artix-7 passed bench check right before pizza
+works_on_my_machine | Sam's bench nRF52 loves this hex, my rev B ignores it completely
+works_on_my_machine | Verilator waveform looks textbook, iCE40 LED stays dead on the bench
+nothing_changed | hands off the driver, i literally only fixed a typo in a comment
+nothing_changed | didn't alter a single line of C, went for coffee and came back
+tried_everything | been staring at this Artix-7 since noon and i'm completely dry
+tried_everything | burnt four hours on every flag in GCC, zero ideas left in the tank
+restarted_it | yanked the barrel jack, plugged it back in
+restarted_it | wiped the STM32 with OpenOCD, reloaded the elf, still sulking
+ask_duck_advice | okay senior duck, your call, where do i poke first?
+ask_duck_advice | just tell me what to fix already
+build_compile | gcc aborted with missing stdio header after upgrading my toolchain
+build_compile | npm run build choked on typescript module resolution errors
+perf_slow | that postgres query stalls for 12 seconds on a tiny table
+perf_slow | compilation takes forever even for a one-line edit in our crate
+rtfm_howto | how do i unpack a tar.gz archive in linux again?
+rtfm_howto | what flag makes grep print line numbers and ignore case?
+peripheral_input | my mechanical spacebar keeps double typing on its own
+peripheral_input | laser printer refuses to pull paper and blinks orange
+git_deploy_ops | github actions CI fails even though pytest passes on my laptop
+git_deploy_ops | my venv disappeared and PATH points to the wrong python3 binary
+logs_error | arm-none-eabi-ld exited 1 with undefined reference to _sbrk again
+logs_error | DMM shows 3.29V at the Teensy pad, Saleae logged 0xA5 then 0x00
+brownout_reset | ESP32 jumps straight back to boot ROM the instant the solenoid clicks
+brownout_reset | bench supply drops into CC mode at 500mA the second i toggle enable
+decoupling_noise | ADS1115 bottom four bits dance wildly whenever the stepper spins
+decoupling_noise | my finger near the Teensy header turns the relay on and off
+voltage_level | fed 5V Uno out into my nRF52 pin, bad?
+voltage_level | soldered the 5V variant of the AMS1117 onto a 1.8V sensor rail
+heat_thermal | blistered my thumb on the LM1117 tab
+heat_thermal | magic grey smoke hissed out of the gate driver and smelled like regret
+uart_serial | minicom dumps pure mojibake from the ATmega with zero line endings
+uart_serial | wired GPS transmit pin to Teensy transmit pin, screen stays blank
+i2c_pullup | Saleae shows SDA glued to ground forever after sending 0x48
+i2c_pullup | shifted 0x76 left by one and the BMP280 still ignores every byte
+spi_mode | W25Q128 ID read comes back all 0xFF whenever I bump SCK past 10MHz
+spi_mode | chip select idles low on this sensor and our frames drift one edge
+usb_enum | dmesg complains about invalid config length and /dev never spawns
+usb_enum | found a micro-B lead; charge light only
+wiring_pins | wiggling the DuPont harness makes the OLED blink back to life
+wiring_pins | left PA9 on default analog mode instead of alt-func, signal dead
+volatile_isr | GCC -O2 hoisted the flag set by EXTI out of my main polling loop
+volatile_isr | called printf inside TIM2_IRQHandler and starved the higher EXTI
+stack_memory | sprintf wrote 80 bytes into a 32-byte local and GDB hits BFAR
+stack_memory | Cortex-M7 keeps reading last frame from L1 after the ADC finished
+watchdog_hang | core spins forever waiting on RDY flag until the 2s timer bites
+watchdog_hang | IWDG bites every 4.2 seconds right while flash erase stalls the core
+verilog_rtl | used = inside my posedge clk block on Artix-7 and stages collapsed
+verilog_rtl | Yosys warns a comb block holds state when my else branch goes MIA
+fpga_timing | passed a 25MHz valid strobe straight into the 16MHz Artix-7 FSM
+fpga_timing | nextpnr reports WNS -2.4ns on the carry chain, PLL refuses to lock
+bugs_c_logic | for i in 0..=len on the Rust slice panicked right at the sentinel
+bugs_c_logic | uptime counter turns negative at 24.8 days and breaks my millis delta
+race_condition | two Tokio tasks swap lock order only when Docker runs all 8 cores
+race_condition | add one printf for debugging and the pthreads crash vanishes cold
+what_changed_followup | busted right after i bumped nrf-hal to 0.18 and swapped to rev C
+what_changed_followup | oh right, i did merge the Docker base image bump an hour ago
+aha_found_it | ...wait, the Teensy isn't even plugged in
+aha_found_it | oh god, i flipped the enable flag backwards on line 19... never mind
+confused_lost | zero clue what trigger edge means
+confused_lost | brain is fried, staring at 40 files in GDB and blanking on step one

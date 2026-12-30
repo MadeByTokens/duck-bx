@@ -1,0 +1,92 @@
+# Isolated handwritten test set for Duck BX v3 (NEVER train on this file).
+# 90 rows = 2 per each of the 45 v3 intents.
+greeting | yo duck
+greeting | hey, 2am and this stm32 still hates me, got a minute?
+bye | cool im signing off, gonna push the fix n grab coffee
+bye | later duck, powering down
+who_are_you | wait what even is this thing, do u have a name?
+who_are_you | new repo who dis, why am i talking to a serial port
+how_it_works | are u running on an llm in the cloud or jsut a tiny cpu?
+how_it_works | what chip is under the hood here, fpga lut magic or what
+thanks | cheers, that helped
+thanks | appreciate u letting me vent thru that, saved my night
+compliment | ngl youre sharper than half the leads on my team
+compliment | pretty smart for a yellow bird
+insult | useless piece of plastic
+insult | damn hollow bath toy, youre literally worse than a rock
+silence_nudge | uhh hold on...
+silence_nudge | wait a sec lemme dig up the rev c schematic and check R12, brain is mush
+quack_banter | quack quack
+quack_banter | here is some virtual bread for your tiny fpga pond
+my_name_is | hey im Alice nice to meet u
+my_name_is | my name is Carlos by the way
+smalltalk_mood | tell me a programming joke
+smalltalk_mood | i need more coffee, friday deploys are killing me
+vague_randomly | esp32 randomly drops wifi
+vague_randomly | oled flickers intermittently, maybe every 10 mins, zero pattern to it
+vague_should | straight from the app note, should work
+vague_should | that relay is supposed to click on boot and it just doesnt do anything
+vague_impossible | impossible, x cant be <0
+vague_impossible | makes no sense, literally nothing in the repo writes to that struct
+worked_yesterday | swear this exact bitstream ran fine last night before bed
+worked_yesterday | rock solid on thursday, broke right before the demo
+works_on_my_machine | runs fine on the nucleo devkit, dies on our custom pcb
+works_on_my_machine | passes verilator and iverilog cleanly, dead on the ice40
+nothing_changed | i didnt touch a single line of firmware, honest
+nothing_changed | literally only renamed a typedef and the whole build tanked
+tried_everything | 4 hrs in, completely out of ideas
+tried_everything | spent 4 hours reading the datasheet and poking around, totally out of clues now
+restarted_it | unplugged usb, replugged, nada
+restarted_it | power cycled the bench supply twice and reflashed via dfu, still completely dead
+ask_duck_advice | what should i check next?
+ask_duck_advice | give me a hint, i dont know what to try
+build_compile | cargo build fails with missing crate version
+build_compile | cmake cant find openssl headers and linker throws undefined symbol
+perf_slow | my python script takes 40 seconds per loop, way too slow
+perf_slow | the web ui is lagging hard and burning 100 percent cpu
+rtfm_howto | how do i exit vim without killing the terminal?
+rtfm_howto | whats the bash command to search text inside files recursively?
+peripheral_input | my external monitor stays blank over hdmi
+peripheral_input | bluetooth earbuds keep disconnecting from my laptop every minute
+git_deploy_ops | git rebase left 12 merge conflicts and detached head
+git_deploy_ops | docker container fails with permission denied mounting /var/run
+logs_error | got -Wconversion then weird traceback, missing log line
+logs_error | dmm: 0.4 ohm gnd to 3v3
+brownout_reset | esp32-s3 reboots the instant wifi tx fires
+brownout_reset | bench psu immediately trips cc mode at 250mA on power up
+decoupling_noise | adc counts on the rp2040 jump +/-40 lsbs every pwm cycle
+decoupling_noise | readings go haywire whenever my hand gets near the board
+voltage_level | hooked 5v arduino tx straight to a 3.3v ice40 bank
+voltage_level | vreg puts out 1.8v not 3v3, wait maybe reverse polarity?
+heat_thermal | irlz44n mosfet is scorching hot after 5s, smell smoke
+heat_thermal | rp2040 ldo is burning my finger and chip starts throttling
+uart_serial | minicom spits garbage, pretty sure 115200 vs 9600
+uart_serial | tx/rx flipped on my ft232 maybe? getting framing errs nonstop on the logic probe
+i2c_pullup | sda stuck low on bme280, forgot 4.7k?
+i2c_pullup | i2c scan gives nack on 0x76, wait is the datasheet 7-bit or 8-bit addr?
+spi_mode | w25q128 returns 0xff on jedec id, cpol/cpha wrong?
+spi_mode | miso is all 0x00, either cs polarity is inverted or the 20mhz clk is too fast
+usb_enum | dmesg shows descriptor read fail -71, no /dev/ttyACM0
+usb_enum | plugged in board n nothing shows up, charge-only cable?
+wiring_pins | wiggled the breadboard wire and oled blinked back to life
+wiring_pins | toggled PA5 forever, forgot alt-func mux is still on TIM2
+volatile_isr | flag set in TIM3_IRQHandler never updates in main at -O2
+volatile_isr | put printf inside exti irq with bad nvic prio, now stalls
+stack_memory | stm32f405 hits HardFault after adding a 4k local char arr
+stack_memory | dma rx ring buf on stm32h7 has stale data til cache flush
+watchdog_hang | iwdg keeps firing every 2s, loop spins on TXE forever
+watchdog_hang | stuck in while(!ready) until the external wdt bites again
+verilog_rtl | used = instead of <= in always (posedge clk), regs race
+verilog_rtl | incomplete if in always holds old val, 10b cut to 8
+fpga_timing | 48mhz pulse goes straight into 16mhz domain, no 2-ff sync
+fpga_timing | nextpnr: -1.8ns slack, 13.2MHz vs 16
+bugs_c_logic | segfault in parser, looped <= len instead of < len
+bugs_c_logic | uint16_t millis wraps at 65s so timeout goes negative lol
+race_condition | two freertos tasks share that queue w/o a mutex, corrupts only under heavy load
+race_condition | async cb beats init, classic heisenbug
+what_changed_followup | oh right, bumped esp-idf from 5.1 to 5.3 this morning
+what_changed_followup | swapped to rev c pcb and a longer 2m usb cable right before lunch
+aha_found_it | checking the Makefile... oh crap i flashed last nights .bin
+aha_found_it | reading my own diff and... wait no i swapped src and dst args
+confused_lost | idk what u mean tbh
+confused_lost | no clue where to even start digging into this mess, brain is completely fried

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 650" width="1140" height="650">
+  <defs>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/></marker><marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#818CF8"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/></marker><marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/></marker><marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FB7185"/></marker><marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#64748B"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#9CA3AF"/></marker>
+    <pattern id="hatch-rose" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#3B0D1D"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#FB7185" stroke-width="2" stroke-opacity="0.28"/>
+    </pattern>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1520"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="1138.5" height="648.5" rx="14" fill="url(#bg-grad)" stroke="#30363D" stroke-width="1.5"/>
+
+  <text x="30" y="39" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Hardware Resource Map: 32/32 BRAMs &amp; 1 MB Quad-SPI Flash</text>
+  <text x="30" y="61" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9CA3AF">Every single on-chip memory block and 97.7% of the 704 KiB userdata flash area put to work</text>
+  <line x1="30" y1="74" x2="1110" y2="74" stroke="#30363D" stroke-width="1"/>
+  <rect x="916" y="22" width="194" height="24" rx="12" fill="#3B2606" stroke="#FBBF24" stroke-width="1.1"/><text x="1013.0" y="38" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FDE68A">688.2 / 704 KiB Userdata</text>
+  <rect x="757" y="22" width="151" height="24" rx="12" fill="#063B27" stroke="#34D399" stroke-width="1.1"/><text x="832.5" y="38" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A7F3D0">16 KiB BRAM (100%)</text>
+  <rect x="28" y="96" width="760" height="236" rx="10" fill="#131922" stroke="#444C56" stroke-width="1.2"/>
+  <text x="46" y="120" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F0F6FC">On-Chip Block RAM — 32 / 32 SB_RAM40_4K Cells (16 KiB, 100%)</text>
+  <text x="46" y="138" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#9CA3AF">Power-of-2 addressing (slot &lt;&lt; 4) · qm folded into sm[240:255] · lbuf shares x0m[128:255]</text>
+  <rect x="46" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="89.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="89.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 00</text>
+  <rect x="137" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="180.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="180.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 01</text>
+  <rect x="228" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="271.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="271.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 02</text>
+  <rect x="319" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="362.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="362.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 03</text>
+  <rect x="410" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="453.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="453.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 04</text>
+  <rect x="501" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="544.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="544.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 05</text>
+  <rect x="592" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="635.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="635.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 06</text>
+  <rect x="683" y="152" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="726.0" y="168" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="726.0" y="181" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 07</text>
+  <rect x="46" y="193" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="89.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="89.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 08</text>
+  <rect x="137" y="193" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="180.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="180.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 09</text>
+  <rect x="228" y="193" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="271.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="271.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 10</text>
+  <rect x="319" y="193" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="362.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">kv.K</text>
+  <text x="362.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 11</text>
+  <rect x="410" y="193" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="453.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="453.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 12</text>
+  <rect x="501" y="193" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="544.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="544.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 13</text>
+  <rect x="592" y="193" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="635.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="635.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 14</text>
+  <rect x="683" y="193" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="726.0" y="209" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="726.0" y="222" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 15</text>
+  <rect x="46" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="89.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="89.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 16</text>
+  <rect x="137" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="180.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="180.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 17</text>
+  <rect x="228" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="271.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="271.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 18</text>
+  <rect x="319" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="362.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="362.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 19</text>
+  <rect x="410" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="453.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="453.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 20</text>
+  <rect x="501" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="544.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="544.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 21</text>
+  <rect x="592" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="635.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="635.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 22</text>
+  <rect x="683" y="234" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="726.0" y="250" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">kv.V</text>
+  <text x="726.0" y="263" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 23</text>
+  <rect x="46" y="275" width="86" height="36" rx="5" fill="#3B2606" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="89.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FDE68A">xm</text>
+  <text x="89.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 24</text>
+  <rect x="137" y="275" width="86" height="36" rx="5" fill="#063B27" stroke="#34D399" stroke-width="1.2"/>
+  <text x="180.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#A7F3D0">x0m*</text>
+  <text x="180.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 25</text>
+  <rect x="228" y="275" width="86" height="36" rx="5" fill="#3B2606" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="271.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FDE68A">hm</text>
+  <text x="271.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 26</text>
+  <rect x="319" y="275" width="86" height="36" rx="5" fill="#3B2606" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="362.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FDE68A">fm</text>
+  <text x="362.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 27</text>
+  <rect x="410" y="275" width="86" height="36" rx="5" fill="#3B0D1D" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="453.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FECDD3">sm*</text>
+  <text x="453.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 28</text>
+  <rect x="501" y="275" width="86" height="36" rx="5" fill="#1E293B" stroke="#64748B" stroke-width="1.2"/>
+  <text x="544.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#CBD5E1">idm</text>
+  <text x="544.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 29</text>
+  <rect x="592" y="275" width="86" height="36" rx="5" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="635.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">expt</text>
+  <text x="635.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 30</text>
+  <rect x="683" y="275" width="86" height="36" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="726.0" y="291" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">rsq</text>
+  <text x="726.0" y="304" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#9CA3AF">BRAM 31</text>
+  <text x="46" y="320" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9CA3AF">*x0m[0:127]=x0, [128:255]=ASCII lbuf (0 extra BRAM)   ·   *sm[0:191]=scores, [200:213]=router_bias, [240:255]=qm</text>
+  <rect x="808" y="96" width="304" height="236" rx="10" fill="#131922" stroke="#444C56" stroke-width="1.2"/>
+  <text x="826" y="120" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F0F6FC">iCE40LP8K Utilization</text>
+  <text x="826" y="138" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#9CA3AF">duck.bin (seed 11, SELF_RETURN=0)</text>
+  <text x="826" y="158" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">Logic Cells</text>
+  <text x="1094" y="158" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#C7D2FE">6,747 / 7,680 (87%)</text>
+  <rect x="826" y="164" width="268" height="12" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="827" y="165" width="233.7" height="10" rx="5" fill="#818CF8"/>
+  <text x="826" y="194" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">Block RAM</text>
+  <text x="1094" y="194" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#A7F3D0">32 / 32 (100%)</text>
+  <rect x="826" y="200" width="268" height="12" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="827" y="201" width="266.0" height="10" rx="5" fill="#34D399"/>
+  <text x="826" y="230" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">Global Buffers</text>
+  <text x="1094" y="230" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC">8 / 8 (100%)</text>
+  <rect x="826" y="236" width="268" height="12" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="827" y="237" width="266.0" height="10" rx="5" fill="#38BDF8"/>
+  <text x="826" y="266" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">DSPs (none on chip)</text>
+  <text x="1094" y="266" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#FDE68A">0 / 0 (0)</text>
+  <rect x="826" y="272" width="268" height="12" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="826" y="306" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#A7F3D0">CLK brain: 22.33 MHz  (PASS ≥16 MHz)</text>
+  <text x="826" y="321" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#7DD3FC">USB clk48: 36.75 MHz  (&gt;3.0× @ 12 MHz)</text>
+  <rect x="28" y="352" width="1084" height="248" rx="10" fill="#131922" stroke="#444C56" stroke-width="1.2"/>
+  <text x="46" y="376" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F0F6FC">External 1 MB SPI Flash (0x000000 – 0x100000) — Drawn to Exact Byte Scale</text>
+  <text x="46" y="394" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#9CA3AF">Adesto AT25SF081 · All writes verified by tools/safe_flash.py with readback · Bootloader area is forbidden</text>
+  <rect x="46.0" y="412" width="163.8" height="48" fill="url(#hatch-rose)" stroke="#FB7185" stroke-width="1.3"/>
+  <text x="127.9" y="433" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">Bootloader (RO)</text>
+  <text x="127.9" y="449" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#FECDD3">160 KiB</text>
+  <rect x="209.8" y="412" width="163.8" height="48" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="291.6" y="433" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">duck.bin (135.1K)</text>
+  <text x="291.6" y="449" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#7DD3FC">160 KiB slot</text>
+  <rect x="373.5" y="412" width="704.3" height="48" fill="#063B27" stroke="#34D399" stroke-width="1.3"/>
+  <text x="725.7" y="433" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">duck_weights.bin — Model, Vocab &amp; UI Strings (704,736 B = 688.2 KiB / 704 KiB = 97.7%)</text>
+  <text x="725.7" y="449" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#A7F3D0">0x050000–0x0FC0E0</text>
+  <rect x="1077.8" y="412" width="16.2" height="48" fill="#1E293B" stroke="#64748B" stroke-width="1.3"/>
+  <line x1="46.0" y1="460" x2="46.0" y2="466" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="46.0" y="474" text-anchor="start" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9CA3AF">0x000000</text>
+  <line x1="209.8" y1="460" x2="209.8" y2="466" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="209.8" y="474" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9CA3AF">0x028000</text>
+  <line x1="373.5" y1="460" x2="373.5" y2="466" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="373.5" y="474" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9CA3AF">0x050000</text>
+  <line x1="1077.8" y1="460" x2="1077.8" y2="466" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="1077.8" y="486" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9CA3AF">0x0FC0E0</text>
+  <line x1="1094.0" y1="460" x2="1094.0" y2="466" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="1094.0" y="474" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9CA3AF">1 MB</text>
+  <polygon points="373.5,460 1077.8,460 1094,512 46,512" fill="#34D399" fill-opacity="0.06" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="4,3"/>
+  <text x="570.0" y="504" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" font-weight="700" fill="#A7F3D0">Zoom: duck_weights.bin (0x050000 – 0x0FC0E0 · 704,736 bytes · exact byte scale)</text>
+  <rect x="46.0" y="512" width="18.3" height="54" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="55.1" y="543" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#7DD3FC">V</text>
+  <text x="55.1" y="581" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#9CA3AF">VOCAB</text>
+  <rect x="64.3" y="512" width="146.2" height="54" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="137.4" y="535" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">EMBED</text>
+  <text x="137.4" y="551" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#C7D2FE">96 KiB</text>
+  <text x="137.4" y="581" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#9CA3AF">0x053000</text>
+  <rect x="210.5" y="512" width="79.2" height="54" fill="#0C2D48" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="250.1" y="535" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="700" fill="#F0F6FC">STREAM</text>
+  <text x="250.1" y="551" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.6" fill="#7DD3FC">52 KiB</text>
+  <text x="250.1" y="581" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#9CA3AF">0x06B000</text>
+  <rect x="289.6" y="512" width="18.3" height="54" fill="#3B0D1D" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="298.8" y="543" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FECDD3">L</text>
+  <text x="298.8" y="581" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#9CA3AF">LOOP+UI</text>
+  <rect x="307.9" y="512" width="103.5" height="54" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="359.7" y="535" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="700" fill="#F0F6FC">CODA+OUT</text>
+  <text x="359.7" y="551" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.6" fill="#C7D2FE">68 KiB</text>
+  <text x="359.7" y="581" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#9CA3AF">0x07B000</text>
+  <rect x="411.5" y="512" width="682.5" height="54" fill="#3B2606" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="752.7" y="535" text-anchor="middle" font-family="DejaVu Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#F0F6FC">14 × Sparse MoE FFN Experts (stride 0x8010 = 32,784 B each)</text>
+  <text x="752.7" y="551" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#FDE68A">448.2 KiB  ·  0x08C000–0x0FC0E0</text>
+  <text x="752.7" y="581" text-anchor="middle" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#9CA3AF">EXPERT_BASE</text>
+  <line x1="460.2" y1="557" x2="460.2" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="509.0" y1="557" x2="509.0" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="557.7" y1="557" x2="557.7" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="606.5" y1="557" x2="606.5" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="655.2" y1="557" x2="655.2" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="704.0" y1="557" x2="704.0" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="752.7" y1="557" x2="752.7" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="801.5" y1="557" x2="801.5" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="850.2" y1="557" x2="850.2" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="899.0" y1="557" x2="899.0" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="947.7" y1="557" x2="947.7" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="996.5" y1="557" x2="996.5" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="1045.2" y1="557" x2="1045.2" y2="566" stroke="#FBBF24" stroke-width="0.7" stroke-opacity="0.55"/>
+  <line x1="30" y1="614" x2="1110" y2="614" stroke="#30363D" stroke-width="1"/>
+  <text x="30" y="634" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6E7681">Free userdata tail: 0x0FC0E0–0x100000 (15.8 KiB) · LOOP_PARAM 0x078000 (4K) · CORE_MAT 0x079000 (6K) · UI_BASE 0x07A800 (2K)</text>
+  <text x="1110" y="634" text-anchor="end" font-family="DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6E7681">Source: model/duck_fixed.py</text>
+  </svg>
