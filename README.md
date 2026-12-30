@@ -49,7 +49,7 @@ Or use the helper script on Linux (Docker is only needed for flashing, probing, 
 
 ### Try It in Your Browser (Bit-Exact Emulator)
 
-No TinyFPGA BX on your desk? Chat with the exact same model directly in your browser at **[www.madebytokens.com/duck-bx](https://www.madebytokens.com/duck-bx/)**. It loads the real **689 KiB `release/duck_weights.bin`** flash image in pure client-side JavaScript (zero backend, zero cloud) and includes a live **Silicon X-Ray** panel showing on-chip flash tokenization, loop depth (`1L–4L`), 3-gram `COPY` hits, the 14-expert MoE heatmap, `rw0..rw3` anti-repetition ring, `LFSR` state, and the emulated `duck_mood_led.v` eye LED.
+No TinyFPGA BX on your desk? Chat with the exact same model directly in your browser at **[www.madebytokens.com/duck-bx](https://www.madebytokens.com/duck-bx/)**. It loads the real **689 KiB `release/duck_weights.bin`** flash image in pure client-side JavaScript (zero backend, zero cloud) and includes a live **Silicon X-Ray** panel showing on-chip flash tokenization, loop depth (`1L–4L`), 3-gram `COPY` hits, the 14-expert MoE heatmap, `rw0..rw3` anti-repetition ring, `LFSR` state, and the emulated `duck_mood_led.v` eye LED. See [docs/web-emulator.md](docs/web-emulator.md) for details.
 
 Run or verify it locally:
 
@@ -194,6 +194,8 @@ Copy `projects/blink` to `projects/<name>`, keep `top.v`, `top_tb.v`, and `pins.
 
 ## Learn More
 
+- [Training & dataset pipeline (v3c recipe, augmentations, hygiene gate & halt distillation)](docs/training-and-dataset.md)
+- [Web emulator guide (bit-exact JS arithmetic, Silicon X-Ray & GitHub Pages)](docs/web-emulator.md)
 - [Looped-MoE architecture plan & v1–v3 results](docs/looped-moe-plan.md)
 - [Future TinyFPGA BX ideas, Rotate-the-Loop notes & slash-command reference](docs/future-ideas.md)
 - [Path A alternative: trigram-hash NN + FSM rubber duck](docs/rubber-duck-path-a.md)
